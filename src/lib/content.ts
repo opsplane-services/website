@@ -24,6 +24,15 @@ export interface SiteContent {
     title: string;
     lede: string;
     primary: string;
+    /** Labels in the hero animation. */
+    visual: {
+      alt: string;
+      core: string[];
+      tools: Record<
+        'gateway' | 'flags' | 'ai' | 'security' | 'oncall' | 'secrets' | 'workflows' | 'incidents',
+        string
+      >;
+    };
   };
   services: {
     eyebrow: string;
@@ -144,6 +153,20 @@ export const content: SiteContent = {
     lede:
       'Identity and secrets, feature flags, an API gateway, incidents and on-call, and governed AI, in one platform of small Rust services. Run it as a managed service or on your own Kubernetes, on the cloud and in the region you choose. Broad enough to replace a shelf of SaaS subscriptions, small enough that one team can operate it. You write the business logic; OpsPlane covers everything around it.',
     primary: 'Get in touch',
+    visual: {
+      alt: 'Eight separate tools, tangled in connections, come together into one platform around your business logic.',
+      core: ['Your', 'business', 'logic'],
+      tools: {
+        gateway: 'Gateway',
+        flags: 'Flags',
+        ai: 'AI',
+        security: 'Security',
+        oncall: 'On-call',
+        secrets: 'Secrets',
+        workflows: 'Workflows',
+        incidents: 'Incidents',
+      },
+    },
   },
   services: {
     eyebrow: 'The platform',

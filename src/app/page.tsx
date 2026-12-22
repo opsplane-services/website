@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { ButtonLink } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
+import { HeroVisual } from '@/components/HeroVisual';
 import { ServicePanel } from '@/components/ServicePanel';
 import { content as dict, type ServiceId } from '@/lib/content';
 
@@ -31,21 +32,24 @@ export default function LandingPage() {
   return (
     <>
       {/* Hero */}
-      <section className="border-b border-border">
-        <div className="mx-auto max-w-6xl px-4 py-16 md:px-6 md:py-24">
-          <p className="eyebrow">{dict.hero.eyebrow}</p>
-          <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-5xl md:leading-[1.1]">
-            {dict.hero.title}
-          </h1>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground-secondary">
-            {dict.hero.lede}
-          </p>
-          <div className="mt-8">
-            <ButtonLink href="/contact" size="lg">
-              {dict.hero.primary}
-              <ArrowRight size={16} strokeWidth={1.5} />
-            </ButtonLink>
+      <section className="overflow-hidden border-b border-border">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 md:px-6 lg:grid-cols-2 lg:gap-16 lg:py-20">
+          <div>
+            <p className="eyebrow">{dict.hero.eyebrow}</p>
+            <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-5xl md:leading-[1.1]">
+              {dict.hero.title}
+            </h1>
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground-secondary">
+              {dict.hero.lede}
+            </p>
+            <div className="mt-8">
+              <ButtonLink href="/contact" size="lg">
+                {dict.hero.primary}
+                <ArrowRight size={16} strokeWidth={1.5} />
+              </ButtonLink>
+            </div>
           </div>
+          <HeroVisual className="mx-auto w-full max-w-[500px]" />
         </div>
       </section>
 
