@@ -45,7 +45,8 @@ src/lib/
 
 The visual language is copied from the platform console, not re-invented:
 
-- Pure black and white accents, no colour beyond severity states
+- Pure black and white accents, no colour beyond severity states and the one orange accent in the
+  hero animation (`src/components/HeroVisual.tsx`)
 - `border-radius: 0` and no shadows everywhere
 - Inter, with `lucide-react` icons at `strokeWidth={1.5}`
 - CSS-variable tokens in `src/app/globals.css`, `.dark` class for dark mode
